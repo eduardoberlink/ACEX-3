@@ -1,4 +1,4 @@
-# Fase 6 – o que foi implementado
+# Fase 7 – o que foi implementado
 
 Rodar: `python fase6/fase6.py` (a partir da raiz do ACEX) **ou** `python fase6.py` (dentro da pasta).
 
@@ -30,8 +30,3 @@ Todas as constantes de "sensação" (gravidade, tempos, distâncias) ficam no co
 3. **Setor 4:** pegue o **açaí** (o atalho por cima só é alcançável com o 3º pulo) ou atravesse as plataformas móveis.
 4. Passe pelo guardião (3 golpes/pisadas, ou corra) e abra a **porta**.
 
-## Notas importantes
-- **Escalada (segurar W):** o código antigo não funcionava (o `colliderect` dava `False` com o jogador só encostado na parede). Foi removida e substituída pelo pulo na parede, que só vale nas `Parede` (troncos da torre).
-- **Física do pulo preservada:** 1 pulo = 64 px, 2 = 128 px, 3 = 192 px (igual ao original); o nível foi desenhado em cima disso.
-- A plataforma aérea do setor 3 (y=200) continua inalcançável, como já era; é só obstáculo/cenário.
-- Os caminhos dos assets agora são relativos ao arquivo (`support.caminho_asset`), então o jogo abre de qualquer pasta.
